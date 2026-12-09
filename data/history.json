@@ -1193,6 +1193,14 @@
       "precipitationMm": 2.286,
       "sourceUrl": "https://www.wunderground.com/dashboard/pws/IVAUGH20/graph/2026-12-07/2026-12-07/daily",
       "capturedAt": "2026-12-08T16:47:45.037Z"
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "stationId": "IVAUGH20",
+      "precipitationIn": 0,
+      "precipitationMm": 0,
+      "sourceUrl": "https://www.wunderground.com/dashboard/pws/IVAUGH20/graph/2026-12-08/2026-12-08/daily",
+      "capturedAt": "2026-12-09T19:00:50.844Z"
     }
   }
 }
