@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "stationId": "IVAUGH20",
-  "precipitationIn": 0,
-  "precipitationMm": 0,
-  "sourceUrl": "https://www.wunderground.com/dashboard/pws/IVAUGH20/graph/2026-12-10/2026-12-10/daily",
-  "capturedAt": "2026-12-11T22:01:28.803Z"
+  "precipitationIn": 0.01,
+  "precipitationMm": 0.254,
+  "sourceUrl": "https://www.wunderground.com/dashboard/pws/IVAUGH20/graph/2026-12-11/2026-12-11/daily",
+  "capturedAt": "2026-12-12T20:48:00.929Z"
 }
